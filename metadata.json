@@ -1,0 +1,5 @@
+{
+  "name": "4Runner Custom Advisor",
+  "description": "An AI chat agent that provides consultation on customizing the 2025 Toyota 4Runner by comparing various information from websites based on the official manual.",
+  "requestFramePermissions": []
+}
